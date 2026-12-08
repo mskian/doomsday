@@ -29,7 +29,7 @@ An unofficial Doctor Doom-inspired poster and mobile wallpaper studio. Create pe
 
 ## Local development
 
-Requires Node.js 22.12+ and pnpm 10.
+Requires Node.js 22.12+ and pnpm.
 
 ```sh
 npm install -g pnpm
